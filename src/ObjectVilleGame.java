@@ -143,7 +143,6 @@ class City {
         if (populationStorage > 0 && numberOfPopulationReceivers > 0) {
             sharedPopulation = populationStorage / numberOfPopulationReceivers;
         }
-
         int sharedGoods = 0;
         if (goodsStorage > 0 && numberOfCommercial > 0) {
             sharedGoods = goodsStorage / numberOfCommercial;
