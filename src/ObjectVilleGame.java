@@ -828,7 +828,6 @@ class Commercial extends Building implements Connectable, Upgrade, ResourceProdu
         } else {
             demand = 1;
         }
-
         System.out.println("Commercial at (" + row + "," + col + ") generated " + output + " lifestyle");
 
         if (buildingLevel > oldLevel) {
